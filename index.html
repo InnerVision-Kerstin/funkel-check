@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Was wäre möglich? Dein Funkel Check</title>
+<title>Was wäre möglich? Dein Strahlen Check</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lato@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lato@5/700.css">
@@ -106,13 +106,13 @@
   <section id="start">
     <div class="startwrap">
       <div class="hero">
-        <span class="label">Dein Funkel Check</span>
+        <span class="label">Dein Strahlen Check</span>
         <h1>Was wäre möglich? ✨</h1>
         <span class="sub">Schau, wo du gerade stehst. Und wo dein Zauber auf dich wartet.</span>
       </div>
       <img class="me" src="kerstin.png" alt="Kerstin mit Wunderkerzen">
       <div class="by">Ein Geschenk von Kerstin<small>Mentaltrainerin · InnerVision</small></div>
-      <p class="intro"><b>Jeder Mensch strahlt, wenn er in seiner Kraft ist. ✨</b><br>Wir kommen alle mit Talenten auf die Welt. Unterwegs verlieren wir sie, und mit ihnen unser Strahlen.<br><b>Finde raus, wo dein Funkeln gerade steckt.</b></p>
+      <p class="intro"><b>Jeder Mensch strahlt, wenn er in seiner Kraft ist. ✨</b><br>Wir kommen alle mit Talenten auf die Welt. Unterwegs verlieren wir sie, und mit ihnen unser Strahlen.<br><b>Finde raus, wo dein Strahlen gerade steckt.</b></p>
       <p class="intro" style="margin-top:10px;font-size:15px;opacity:.9">10 kleine Schritte, ungefähr 4 Minuten. Es gibt kein richtig und kein falsch, nur dein ehrliches Bauchgefühl von heute.</p>
       <div class="center" style="margin-top:22px"><button class="btn" id="go">Los geht's 🌙</button></div>
     </div>
@@ -306,7 +306,7 @@ const LIFE=[
    wi:"Was wäre, wenn Geld einfach zu dir fließen darf?"},
   {key:"Freizeit",em:"🎨",qs:[
     {q:"Wann hast du das letzte Mal etwas nur aus Spaß gemacht, ganz ohne Grund?",lo:"Weiß ich nicht mehr",hi:"Erst gestern"}],
-   best:"Du gönnst dir Spaß und Leichtigkeit. Genau das hält dein Funkeln am Leben.",
+   best:"Du gönnst dir Spaß und Leichtigkeit. Genau das hält dein Strahlen am Leben.",
    grow:"Spaß ohne Grund ist bei dir gerade ziemlich selten. Irgendwann ist alles nur noch Pflicht, und das Leben fühlt sich grau an.",
    ask:"Was hast du als Kind stundenlang gemacht, einfach weil es Freude gemacht hat?",
    wi:"Was wäre, wenn du wieder etwas nur aus Freude machst?"}
@@ -316,7 +316,7 @@ const STEPS=[
   {part:"Teil 1 · Was in dir steckt",label:"Deine Kraft",title:"Wie geht's deinem Akku?",items:[["i",0],["i",1]]},
   {part:"Teil 1 · Was in dir steckt",label:"Deine Grenzen",title:"Wo bleibst du?",items:[["i",2],["i",3]]},
   {part:"Teil 1 · Was in dir steckt",label:"Deine Gedanken",title:"Was sagt die Stimme im Kopf?",items:[["i",4],["i",5]]},
-  {part:"Teil 1 · Was in dir steckt",label:"Dein Funkeln",title:"Wie viel Leichtigkeit ist da?",items:[["i",6],["i",7]]},
+  {part:"Teil 1 · Was in dir steckt",label:"Dein Strahlen",title:"Wie viel Leichtigkeit ist da?",items:[["i",6],["i",7]]},
   {part:"Teil 2 · Dein Alltag",label:"Arbeit",title:"Wie fühlt sich dein Job an?",items:[["l",0]]},
   {part:"Teil 2 · Dein Alltag",label:"Liebe",title:"Wie geht's dir in der Liebe?",items:[["l",1]]},
   {part:"Teil 2 · Dein Alltag",label:"Kinder",title:"Wie geht's dir als Mama oder Papa?",items:[["l",2]]},
@@ -386,7 +386,7 @@ function renderStep(){
     body.appendChild(c);
   });
   document.getElementById('back').style.visibility=cur===0?'hidden':'visible';
-  document.getElementById('fwd').textContent=cur===STEPS.length-1?'Zeig mir mein Funkeln ✨':'Weiter';
+  document.getElementById('fwd').textContent=cur===STEPS.length-1?'Zeig mir mein Strahlen ✨':'Weiter';
 }
 
 const show=id=>{['start','quiz','result'].forEach(x=>document.getElementById(x).style.display=x===id?'block':'none');window.scrollTo({top:0,behavior:'smooth'});};
@@ -431,9 +431,9 @@ function render(){
 
   const all=iv.concat(lScore),avg=avgArr(all);
   let head,msg;
-  if(avg>=7.5){head="Du funkelst schon richtig ✨";msg="Da ist so viel Licht in dir. Jetzt geht es nur noch darum, es noch bewusster zu leben und es dir selbst zu gönnen.";}
-  else if(avg>=5){head="Dein Funkeln ist da 🌙";msg="Manches läuft schon richtig schön, anderes ist noch ein bisschen müde. Genau da wartet dein Zauber, und er ist näher, als du denkst.";}
-  else{head="Dein Funkeln ist nur gerade leise 💛";msg="Vieles fühlt sich im Moment schwer an. Das bleibt nicht so. Du hast diesen Check gemacht, und das ist schon der erste Schritt zu dir.";}
+  if(avg>=7.5){head="Du strahlst schon richtig ✨";msg="Da ist so viel Licht in dir. Jetzt geht es nur noch darum, es noch bewusster zu leben und es dir selbst zu gönnen.";}
+  else if(avg>=5){head="Dein Strahlen ist da 🌙";msg="Manches läuft schon richtig schön, anderes ist noch ein bisschen müde. Genau da wartet dein Zauber, und er ist näher, als du denkst.";}
+  else{head="Dein Strahlen ist nur gerade leise 💛";msg="Vieles fühlt sich im Moment schwer an. Das bleibt nicht so. Du hast diesen Check gemacht, und das ist schon der erste Schritt zu dir.";}
   document.getElementById('headline').textContent=head;
   document.getElementById('overall').textContent=msg;
 
@@ -456,14 +456,14 @@ function render(){
 function buildMsg(){
   const n=document.getElementById('fName').value.trim(),t=document.getElementById('fTel').value.trim(),
     w=document.getElementById('fWhen').value.trim(),m=document.getElementById('fMsg').value.trim();
-  let s=`Hallo Kerstin,\n\nich hab gerade deinen Funkel Check gemacht und würde mich über einen Rückruf freuen.\n\n${summary}\n`;
+  let s=`Hallo Kerstin,\n\nich hab gerade deinen Strahlen Check gemacht und würde mich über einen Rückruf freuen.\n\n${summary}\n`;
   if(m)s+=`\nWas ich dir noch sagen mag\n${m}\n`;
   s+=`\nName ${n||'-'}\nTelefon ${t||'-'}\nAm besten erreichbar ${w||'-'}\n\nLiebe Grüße\n${n}`;
   return s;
 }
 document.getElementById('mailBtn').addEventListener('click',e=>{
   e.preventDefault();
-  location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Mein Funkel Check Ergebnis')}&body=${encodeURIComponent(buildMsg())}`;
+  location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Mein Strahlen Check Ergebnis')}&body=${encodeURIComponent(buildMsg())}`;
 });
 document.getElementById('waBtn').addEventListener('click',e=>{
   e.currentTarget.href=`https://wa.me/${WA}?text=${encodeURIComponent(buildMsg())}`;
